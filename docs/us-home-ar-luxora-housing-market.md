@@ -1,0 +1,13 @@
+# Luxora, AR Housing Market & Home Prices (2026)
+
+> The typical home in Luxora, AR is worth $31,700. Prices in Mississippi County are up 41% over five years. The typical rent is $745 a month.
+
+## What the data shows
+
+1. Have home prices gone up in Luxora, AR? Prices in Mississippi County are up 58% over ten years, through 2025. In 2025 alone they went up 2%.
+2. The typical home in Luxora, AR is worth $31,700. Prices in Mississippi County are up 41% over five years. The typical rent is $745 a month.
+3. What is the typical home price in Luxora, AR? The typical home in Luxora, AR is worth $31,700. Prices in Mississippi County are up 41% over five years. The typical rent is $745 a month.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/home/ar/luxora/housing-market](https://www.aptologia.com/us/home/ar/luxora/housing-market)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
